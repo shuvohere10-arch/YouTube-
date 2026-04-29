@@ -11,7 +11,7 @@ from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, fil
 #        CONFIGURATION
 # ============================
 BOT_TOKEN = "8648135940:AAEfuyl-dVJQ2u2MG9DZubENET7y1cCkQKk"
-SERVER_URL = "https://your-server.com"  # তোমার server এর URL (Railway/Render এ deploy করলে সেই URL)
+SERVER_URL = "https://youtube-23vo.onrender.com"  # তোমার server এর URL (Railway/Render এ deploy করলে সেই URL)
 PORT = 5000
 
 # ============================
